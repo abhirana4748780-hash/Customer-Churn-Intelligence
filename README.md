@@ -109,3 +109,5 @@ Python · TensorFlow/Keras · Scikit-learn · Pandas · Streamlit · TensorBoard
 ## Author
 
 Built as part of a Deep Learning practical.
+## Live Demo
+[Open the app](https://customer-churn-intelligence-csfxh3ysk3dyempytwm5app.streamlit.app)
