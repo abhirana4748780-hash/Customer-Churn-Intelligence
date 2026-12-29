@@ -2,8 +2,7 @@
 
 > End-to-end customer churn prediction using an Artificial Neural Network (TensorFlow/Keras), Scikit-learn preprocessing, TensorBoard experiment tracking, and a Streamlit interface.
 
-**Live demo:** https://abhirana4748780-hash-customer-churn-intelligence-app-gizkgf.streamlit.app/git 
-
+**Live demo:** https://customer-churn-intelligence-csfxh3ysk3dyempytwm5app.streamlit.app
 ---
 
 ## Overview
@@ -109,5 +108,3 @@ Python · TensorFlow/Keras · Scikit-learn · Pandas · Streamlit · TensorBoard
 ## Author
 
 Built as part of a Deep Learning practical.
-## Live Demo
-[Open the app](https://customer-churn-intelligence-csfxh3ysk3dyempytwm5app.streamlit.app)
