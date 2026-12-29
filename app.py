@@ -1,6 +1,6 @@
 import pickle
 from pathlib import Path
-
+import keras
 import pandas as pd
 import streamlit as st
 import tensorflow as tf
@@ -72,7 +72,7 @@ BASE_DIR = Path(__file__).resolve().parent
 
 @st.cache_resource
 def load_artifacts():
-    model = tf.keras.models.load_model(
+    model = keras.models.load_model(
         BASE_DIR / "model.h5",
         compile=False,
     )
